@@ -1,1 +1,7 @@
 .claude/
+# local agent notes
+CLAUDE*.md
+HANDOFF*.md
+NEXT_SESSION_PROMPT*.md
+docs/claude/
+.mcp.json
